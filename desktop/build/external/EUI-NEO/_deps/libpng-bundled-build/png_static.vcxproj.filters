@@ -1,0 +1,90 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\libpng-1.6.43\png.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\libpng-1.6.43\pngerror.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\libpng-1.6.43\pngget.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\libpng-1.6.43\pngmem.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\libpng-1.6.43\pngpread.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\libpng-1.6.43\pngread.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\libpng-1.6.43\pngrio.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\libpng-1.6.43\pngrtran.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\libpng-1.6.43\pngrutil.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\libpng-1.6.43\pngset.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\libpng-1.6.43\pngtrans.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\libpng-1.6.43\pngwio.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\libpng-1.6.43\pngwrite.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\libpng-1.6.43\pngwtran.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\libpng-1.6.43\pngwutil.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\libpng-1.6.43\png.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\libpng-1.6.43\pngconf.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\flutter\Discussion\desktop\build\external\EUI-NEO\_deps\libpng-bundled-build\pnglibconf.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\libpng-1.6.43\pngpriv.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\libpng-1.6.43\pngdebug.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\libpng-1.6.43\pnginfo.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\libpng-1.6.43\pngstruct.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\flutter\Discussion\desktop\build\external\EUI-NEO\_deps\libpng-bundled-build\pngprefix.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\libpng-1.6.43\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{23592DEF-8147-3C4B-9BEE-121ADB4119A5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{790B2D6C-173A-32C2-AFCB-51185CA49465}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{B1E6AAAE-DEB0-3818-9625-A23D16A7700D}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

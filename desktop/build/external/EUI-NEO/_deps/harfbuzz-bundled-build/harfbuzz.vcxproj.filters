@@ -1,0 +1,111 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\harfbuzz\src\harfbuzz.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\harfbuzz\src\hb-aat-layout.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\harfbuzz\src\hb-aat.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\harfbuzz\src\hb-blob.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\harfbuzz\src\hb-buffer.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\harfbuzz\src\hb-common.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\harfbuzz\src\hb-cplusplus.hh">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\harfbuzz\src\hb-deprecated.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\harfbuzz\src\hb-draw.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\harfbuzz\src\hb-face.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\harfbuzz\src\hb-font.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\harfbuzz\src\hb-map.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\harfbuzz\src\hb-ot-color.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\harfbuzz\src\hb-ot-deprecated.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\harfbuzz\src\hb-ot-font.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\harfbuzz\src\hb-ot-layout.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\harfbuzz\src\hb-ot-math.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\harfbuzz\src\hb-ot-meta.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\harfbuzz\src\hb-ot-metrics.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\harfbuzz\src\hb-ot-name.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\harfbuzz\src\hb-ot-shape.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\harfbuzz\src\hb-ot-var.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\harfbuzz\src\hb-ot.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\harfbuzz\src\hb-paint.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\harfbuzz\src\hb-set.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\harfbuzz\src\hb-shape-plan.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\harfbuzz\src\hb-shape.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\harfbuzz\src\hb-style.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\harfbuzz\src\hb-unicode.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\harfbuzz\src\hb-version.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\harfbuzz\src\hb.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\harfbuzz\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{790B2D6C-173A-32C2-AFCB-51185CA49465}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{B1E6AAAE-DEB0-3818-9625-A23D16A7700D}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

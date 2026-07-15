@@ -1,0 +1,13 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/flutter/Discussion/desktop/build/cmake_install.cmake",
+		"D:/flutter/Discussion/desktop/build/external/EUI-NEO/cmake_install.cmake",
+		"D:/flutter/Discussion/desktop/build/external/EUI-NEO/_deps/glfw-bundled-build/cmake_install.cmake",
+		"D:/flutter/Discussion/desktop/build/external/EUI-NEO/_deps/glfw-bundled-build/src/cmake_install.cmake",
+		"D:/flutter/Discussion/desktop/build/external/EUI-NEO/_deps/libpng-bundled-build/cmake_install.cmake",
+		"D:/flutter/Discussion/desktop/build/external/EUI-NEO/_deps/freetype-bundled-build/cmake_install.cmake",
+		"D:/flutter/Discussion/desktop/build/external/EUI-NEO/_deps/harfbuzz-bundled-build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

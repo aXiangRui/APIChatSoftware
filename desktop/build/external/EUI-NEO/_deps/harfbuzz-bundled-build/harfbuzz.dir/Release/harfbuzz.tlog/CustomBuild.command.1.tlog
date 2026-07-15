@@ -1,0 +1,10 @@
+^D:\FLUTTER\DISCUSSION\DESKTOP\EXTERNAL\EUI-NEO\3RD\HARFBUZZ\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/flutter/Discussion/desktop -BD:/flutter/Discussion/desktop/build --check-stamp-file D:/flutter/Discussion/desktop/build/external/EUI-NEO/_deps/harfbuzz-bundled-build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

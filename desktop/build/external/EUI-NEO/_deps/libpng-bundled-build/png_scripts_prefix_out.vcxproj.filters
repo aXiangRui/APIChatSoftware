@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\flutter\Discussion\desktop\build\CMakeFiles\fc87a4269141d280a06f7952f769ab3f\prefix.out.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\flutter\Discussion\desktop\build\CMakeFiles\1d6f2f5444962328edf3d4e44f6fb176\png_scripts_prefix_out.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\flutter\Discussion\desktop\external\EUI-NEO\3rd\libpng-1.6.43\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="D:\flutter\Discussion\desktop\build\external\EUI-NEO\_deps\libpng-bundled-build\CMakeFiles\png_scripts_prefix_out" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{23592DEF-8147-3C4B-9BEE-121ADB4119A5}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

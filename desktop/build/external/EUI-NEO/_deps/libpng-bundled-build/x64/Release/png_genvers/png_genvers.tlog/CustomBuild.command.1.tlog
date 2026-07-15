@@ -1,0 +1,30 @@
+^D:\FLUTTER\DISCUSSION\DESKTOP\BUILD\CMAKEFILES\72A7778F3D1316E759F4B185CBD0F8A6\LIBPNG.VERS.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E remove D:/flutter/Discussion/desktop/build/external/EUI-NEO/_deps/libpng-bundled-build/libpng.vers
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E copy D:/flutter/Discussion/desktop/build/external/EUI-NEO/_deps/libpng-bundled-build/scripts/vers.out D:/flutter/Discussion/desktop/build/external/EUI-NEO/_deps/libpng-bundled-build/libpng.vers
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\FLUTTER\DISCUSSION\DESKTOP\BUILD\CMAKEFILES\1D6F2F5444962328EDF3D4E44F6FB176\PNG_GENVERS.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\FLUTTER\DISCUSSION\DESKTOP\EXTERNAL\EUI-NEO\3RD\LIBPNG-1.6.43\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/flutter/Discussion/desktop -BD:/flutter/Discussion/desktop/build --check-stamp-file D:/flutter/Discussion/desktop/build/external/EUI-NEO/_deps/libpng-bundled-build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
